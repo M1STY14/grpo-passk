@@ -1,0 +1,4 @@
+torch>=2.6
+transformers>=5.16,<5.23
+peft>=0.18
+numpy
