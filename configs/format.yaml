@@ -1,6 +1,6 @@
 reward: format
 seed: 42
-max_steps: 500
+max_steps: 1000
 learning_rate: 0.00001
 num_generations: 8
 beta: 0.001
