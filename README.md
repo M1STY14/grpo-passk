@@ -35,4 +35,6 @@ python -m pytest
 | gsm8k | 200 problems from GSM8K test (`data/gsm8k_test_subset.json`) | final evaluation |
 | math | 200 problems from MATH-500, 40 from each difficulty level | final evaluation |
 
-`results/baseline_hf/` contains the first measurement of the base model (generated with HF transformers). The tests use it as a reference.
+`results/<dataset>_<model>_seed<seed>/` contains the results for each model. The files with all generated answers are too big for Git, so only the summaries are included.
+
+`results/baseline_hf/` is the first measurement of the base model, made with HF transformers. It used the default Qwen settings (`repetition_penalty=1.1`, `top_k=20`), so its pass@1 is lower (42.6%) than in the later runs (47.5%). We do not compare it with the trained models, only the tests use it.
