@@ -34,8 +34,9 @@ prompt = tokenizer.apply_chat_template(
     make_messages(args.question), tokenize=False, add_generation_prompt=True)
 inputs = tokenizer(prompt, return_tensors="pt").to(device)
 
+# Qwen uses repetition_penalty=1.1 by default, but training and evaluation do not use it
 with torch.no_grad():
-    output = model.generate(**inputs, max_new_tokens=768, do_sample=False)
+    output = model.generate(**inputs, max_new_tokens=768, do_sample=False, repetition_penalty=1.0)
 
 prompt_length = inputs["input_ids"].shape[1]
 answer = tokenizer.decode(output[0][prompt_length:], skip_special_tokens=True)
