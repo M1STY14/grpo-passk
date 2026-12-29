@@ -1,0 +1,22 @@
+{
+  "dataset": "gsm8k",
+  "name": "accuracy",
+  "adapter": "/kaggle/input/notebooks/leokocijan/grpo-02-train-accuracy-and-random/accuracy/final",
+  "seed": 43,
+  "n": 128,
+  "pass_at_k": {
+    "1": 0.564765625,
+    "2": 0.6654933562992126,
+    "4": 0.7469472923697034,
+    "8": 0.8095220607925546,
+    "16": 0.8575833007296354,
+    "32": 0.8940409681233032,
+    "64": 0.9225151935342258,
+    "128": 0.945
+  },
+  "greedy_accuracy": 0.585,
+  "unsolved": 11,
+  "boxed_rate": 0.99515625,
+  "mean_length": 295.66703125,
+  "truncated": 125
+}

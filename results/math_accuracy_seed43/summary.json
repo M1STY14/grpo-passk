@@ -1,0 +1,22 @@
+{
+  "dataset": "math",
+  "name": "accuracy",
+  "adapter": "/kaggle/input/notebooks/leokocijan/grpo-02-train-accuracy-and-random/accuracy/final",
+  "seed": 43,
+  "n": 128,
+  "pass_at_k": {
+    "1": 0.3808203125,
+    "2": 0.47618602362204754,
+    "4": 0.5625761004874387,
+    "8": 0.6370346907670956,
+    "16": 0.7014839303410128,
+    "32": 0.760079243469552,
+    "64": 0.8137347714485409,
+    "128": 0.86
+  },
+  "greedy_accuracy": 0.39,
+  "unsolved": 28,
+  "boxed_rate": 0.884609375,
+  "mean_length": 529.329453125,
+  "truncated": 2979
+}
