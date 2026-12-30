@@ -23,6 +23,7 @@ Use a clean virtual environment, because vLLM needs exact package versions.
 pip install -r requirements-gpu.txt
 python -m scripts.train_grpo --config configs/accuracy.yaml --output outputs/accuracy
 python -m scripts.evaluate --dataset gsm8k --name accuracy --adapter outputs/accuracy/final
+python -m scripts.analyze
 python -m pytest
 ```
 
