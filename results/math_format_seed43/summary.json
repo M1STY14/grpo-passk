@@ -1,0 +1,22 @@
+{
+  "dataset": "math",
+  "name": "format",
+  "adapter": "/kaggle/input/notebooks/leokocijan/grpo-03-train-random-and-format/format/final",
+  "seed": 43,
+  "n": 128,
+  "pass_at_k": {
+    "1": 0.38757812499999994,
+    "2": 0.48152805118110237,
+    "4": 0.5683461886014247,
+    "8": 0.6444881589076888,
+    "16": 0.7086792482770404,
+    "32": 0.7623698934722246,
+    "64": 0.8082780683761875,
+    "128": 0.84
+  },
+  "greedy_accuracy": 0.395,
+  "unsolved": 32,
+  "boxed_rate": 0.896796875,
+  "mean_length": 510.9761328125,
+  "truncated": 2675
+}
